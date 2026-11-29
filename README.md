@@ -46,7 +46,7 @@ system_server
 1. 从 [Releases](https://github.com/WEIHEWU/UnlockRotation-LSPosed/releases) 下载最新 APK 并安装；
 2. 打开 LSPosed 管理器，启用 **解锁旋转** 模块（模块已声明 `staticScope=true`，默认自动勾选 `系统框架 (system)`，无需勾选任何第三方 App）；
 3. **重启手机** 使 `system_server` Hook 生效；
-4. 打开桌面或 LSPosed 管理器中的 **解锁旋转** 配置页：
+4. 在 LSPosed 管理器中点击 **解锁旋转** 的设置入口打开配置页（无桌面图标）：
    - 确认顶部横幅显示“已激活 · 修改实时生效”；
    - 可随时开启/关闭总开关、默认桌面排除开关，或按需勾选/取消任意第三方应用，所有更改即时生效。
 
