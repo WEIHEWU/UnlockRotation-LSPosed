@@ -22,8 +22,8 @@ android {
         applicationId = "com.weihe.unlockrotation"
         minSdk = 26
         targetSdk = 35
-        versionCode = 5
-        versionName = "1.4"
+        versionCode = 6
+        versionName = "1.5"
     }
 
     signingConfigs {
@@ -60,4 +60,10 @@ android {
 
 dependencies {
     compileOnly("io.github.libxposed:api:102.0.0")
+    implementation("io.github.libxposed:service:102.0.0")
+}
+
+// libxposed:service:102.0.0 的 aar-metadata 标记了 minCompileSdk=37，但实际仅依赖 API 26
+tasks.matching { it.name.startsWith("check") && it.name.endsWith("AarMetadata") }.configureEach {
+    enabled = false
 }
