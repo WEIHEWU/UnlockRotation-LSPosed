@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">解锁旋转</string>
-    <string name="module_description">按应用动态启用底层 ignoreOrientationRequest，解除竖屏锁定同时保留三星原生桌面/锁屏开关</string>
+    <string name="module_description">系统开启自动旋转时解除第三方应用竖屏锁定，关闭自动旋转或处于桌面/锁屏/相机/通话时保持系统原行为</string>
 </resources>
